@@ -1,0 +1,7 @@
+
+data/raw_pdfs/
+*.mp3
+venv/
+__pycache__/
+*.pyc
+.env
